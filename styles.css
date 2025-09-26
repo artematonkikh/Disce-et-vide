@@ -1,0 +1,72 @@
+:root {
+  --fs: 18px;
+  --bg: #fff;
+  --text: #111;
+  --brand: #1a73e8;
+}
+
+/* Темы */
+:root[data-theme="dark"] {
+  --bg: #0b0b0c;
+  --text: #eaeaea;
+  --brand: #7aa2ff;
+}
+:root[data-theme="high"] {
+  --bg: #000;
+  --text: #fff;
+  --brand: #ff0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: var(--fs);
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a { color: var(--brand); }
+
+.header, .footer {
+  padding: 1rem;
+  background: var(--brand);
+  color: #fff;
+}
+
+.header nav a {
+  color: #fff;              /* белый цвет текста */
+  text-decoration: none;    /* убираем подчёркивание */
+  font-weight: 600;         /* делаем чуть жирнее для читаемости */
+}
+
+.header nav a:hover,
+.header nav a:focus-visible {
+  text-decoration: underline; /* подчёркивание при наведении/фокусе */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.controls {
+  padding: 1rem;
+  background: #f0f0f0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.controls button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
